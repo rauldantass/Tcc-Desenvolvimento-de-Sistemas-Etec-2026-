@@ -1,0 +1,172 @@
+/* Container principal do topo */
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--cor-fundo-header);
+    padding: 0px 24px; /* Tiramos o padding vertical para a logo gigante não empurrar as bordas */
+    height: 3.5rem; /* Limitamos a altura do cabeçalho para segurar o layout */
+}
+
+/* Parte Esquerda (Menu e Logo) */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 100%; /* Garante que o alinhamento siga a altura do Header */
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    color: #b0b0b0; /* Cor acinzentada do menu */
+    font-size: 20px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.menu-btn:hover {
+    color: #ffffff;
+}
+
+/* Tamanho da Logo em imagem */
+.header-logo {
+    height: 10rem; /* Mantido os seus 10rem */
+    width: auto;
+    object-fit: contain;
+    display: block;
+    margin: -2rem 0; 
+    margin-left: -4rem;
+    margin-right: -10rem;
+    }
+
+/* Parte Central (Pesquisa) */
+.header-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: var(--cor-fundo-input);
+    border-radius: 20px; /* Bordas arredondadas do seu print */
+    overflow: hidden;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid var(--cor-borda);
+}
+
+.search-bar input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 10px 20px;
+    color: var(--cor-texto-principal);
+    font-size: 14px;
+    outline: none;
+}
+
+.search-bar input::placeholder {
+    color: #888888;
+}
+
+.search-bar button {
+    background-color: #2a2a2a; /* Fundo mais claro só na lupa */
+    border: none;
+    color: #aaaaaa;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.search-bar button:hover {
+    background-color: #3a3a3a;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+/* Container que segura o avatar e o menu flutuante */
+.profile-container {
+    position: relative; /* O menu vai flutuar em relação a esse container */
+}
+
+.user-profile-icon {
+    font-size: 24px;
+    color: #4a7ab5;
+    background: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    /* Moldura circular do avatar (antes era estilo inline no componente) */
+    padding: 0;
+    border: 2px solid #3b82f6;
+    border-radius: 50%;
+    overflow: hidden;
+    width: 36px;
+    height: 36px;
+}
+
+.user-profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-profile-icon-placeholder {
+    font-size: 20px;
+    line-height: 36px;
+}
+
+/* A caixa flutuante do menu */
+.profile-dropdown {
+    position: absolute;
+    top: 130%; /* Empurra um pouco para baixo do avatar */
+    right: 0;    /* Alinha pela direita */
+    background-color: var(--cor-fundo-elevado);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6); /* Sombreado para destacar */
+    overflow: hidden;
+    z-index: 1000; /* Garante que fique por cima de tudo (vídeos, banners) */
+}
+
+/* Os botões dentro do menu */
+.dropdown-item {
+    background: none;
+    border: none;
+    color: var(--cor-texto-principal);
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: #2a2d3a;
+}
+
+/* Estilo especial pro botão de sair (vermelhinho) */
+.logout-btn {
+    color: #e53e3e;
+    border-top: 1px solid var(--cor-borda);
+}
+
+.logout-btn:hover {
+    background-color: rgba(229, 62, 62, 0.1);
+}

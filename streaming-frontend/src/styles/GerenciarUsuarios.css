@@ -1,0 +1,144 @@
+
+:root {
+  --excel-bg: #ffffff;
+  --excel-header-bg: #f3f3f3;
+  --excel-border: #d9d9d9;
+  --excel-border-active: #107c41; 
+  --excel-text: #1a1a1a;          
+  --excel-text-muted: #555555;    
+  --excel-danger: #a80000;
+}
+
+.excel-layout-container {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--excel-text) !important;
+  background-color: #ffffff !important;
+  padding: 10px;
+}
+
+/* Barra cinza simulando o topo da planilha */
+.excel-barra-topo {
+  background-color: #e6e6e6 !important;
+  padding: 8px 12px;
+  border: 1px solid var(--excel-border);
+  border-bottom: none;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #444444 !important; /* Forçado cor legível no topo */
+}
+
+.excel-tabela-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--excel-border);
+  background-color: #ffffff !important;
+}
+
+.excel-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem; 
+  background-color: var(--excel-bg) !important;
+}
+
+/* Células de cabeçalho padrão */
+.excel-tabela th {
+  background-color: var(--excel-header-bg) !important;
+  border: 1px solid var(--excel-border);
+  padding: 8px;
+  font-weight: 600;
+  text-align: left;
+  color: #333333 !important; /* Forçado texto escuro nos títulos */
+}
+
+/* Linha interna dos filtros por coluna */
+.excel-linha-filtros td {
+  background-color: #fafafa !important;
+  border: 1px solid var(--excel-border);
+  padding: 4px 6px;
+}
+
+/* Inputs e Selects adaptados para sumir na tabela */
+.excel-linha-filtros input,
+.excel-linha-filtros select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 4px;
+  border: 1px solid var(--excel-border);
+  font-size: 0.8rem;
+  font-family: inherit;
+  background-color: #ffffff !important;
+  color: #000000 !important; /* Força texto preto ao digitar/filtrar */
+}
+
+.excel-linha-filtros input:focus,
+.excel-linha-filtros select:focus {
+  outline: none;
+  border-color: var(--excel-border-active);
+  box-shadow: inset 0 0 2px rgba(16, 124, 65, 0.2);
+}
+
+/* Linhas e Células de dados */
+.excel-tabela tbody tr {
+  border-bottom: 1px solid var(--excel-border);
+  background-color: #ffffff !important; /* Garante fundo branco nas linhas */
+}
+
+.excel-tabela tbody tr:hover {
+  background-color: #f2f7f4 !important; /* Destaque sutil esverdeado */
+}
+
+/* A MÁGICA ESTÁ AQUI: Força toda célula a renderizar texto escuro, mesmo sob tema global dark */
+.excel-tabela td {
+  border: 1px solid var(--excel-border); 
+  padding: 6px 8px;
+  vertical-align: middle;
+  color: var(--excel-text) !important; /* Proteção máxima de contraste */
+}
+
+/* Textos internos da célula */
+.excel-nome strong {
+  font-weight: 600;
+  color: #000000 !important; /* Nome do usuário em preto total */
+}
+
+.excel-email {
+  font-size: 0.75rem;
+  color: var(--excel-text-muted) !important; /* E-mail em cinza bem nítido */
+}
+
+.excel-texto-simples {
+  text-transform: capitalize;
+  color: var(--excel-text) !important;
+}
+
+/* Botões utilitários no estilo de planilha */
+.excel-celula-limpar button {
+  width: 100%;
+  background: #f0f0f0 !important;
+  border: 1px solid var(--excel-border);
+  color: #333333 !important;
+  padding: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.excel-celula-limpar button:hover {
+  background: #e2e2e2 !important;
+}
+
+.excel-btn-deletar {
+  background: none !important;
+  border: 1px solid transparent;
+  color: var(--excel-danger) !important;
+  cursor: pointer;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+}
+
+.excel-btn-deletar:hover {
+  border-color: var(--excel-danger) !important;
+  background-color: #fff0f0 !important;
+}

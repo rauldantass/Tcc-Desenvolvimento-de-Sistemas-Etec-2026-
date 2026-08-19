@@ -1,0 +1,119 @@
+/* ==========================================
+   PÁGINA: MEU CURSO (DASHBOARD DO ALUNO)
+   ========================================== */
+/* Reaproveita as classes globais .video-grid / .video-card / .thumbnail-container
+   (definidas em App.css) para manter a mesma cara dos cards de vídeo usados na
+   Home, Explorar e Perfil do Professor — só o que é específico desta tela fica aqui. */
+
+/* --- ESTADO DE CARREGAMENTO --- */
+.mc-estado {
+  color: var(--cor-texto-principal);
+  padding: 32px;
+}
+
+/* --- CONTAINER GERAL --- */
+.mc-container {
+  padding: 24px;
+  color: var(--cor-texto-principal);
+  background: var(--cor-fundo);
+  min-height: 100vh;
+}
+
+/* --- CABEÇALHO --- */
+.mc-header {
+  margin-bottom: 32px;
+}
+
+.mc-header-titulo {
+  margin: 0 0 4px;
+}
+
+.mc-header-subtitulo {
+  color: var(--cor-texto-secundario);
+  margin: 0;
+}
+
+/* --- ESTADO VAZIO (SEM CURSOS) --- */
+.mc-vazio {
+  color: var(--cor-texto-secundario);
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* --- FILEIRA POR CURSO --- */
+.mc-fileira {
+  margin-bottom: 40px;
+}
+
+.mc-fileira-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.mc-fileira-titulo {
+  font-size: 20px;
+  margin: 0;
+}
+
+.mc-fileira-contagem {
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+}
+
+/* --- FAIXA DE PROFESSORES DA FILEIRA --- */
+.mc-professores-lista {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.mc-professor-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--cor-fundo-cards);
+  border: 1px solid var(--cor-borda);
+  border-radius: 20px;
+  padding: 6px 14px 6px 6px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.mc-professor-chip:hover {
+  border-color: var(--cor-accent);
+}
+
+.mc-professor-chip-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--cor-fundo-input);
+  flex-shrink: 0;
+}
+
+.mc-professor-chip-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mc-professor-chip-avatar-placeholder {
+  font-size: 14px;
+  line-height: 28px;
+  display: block;
+  text-align: center;
+}
+
+.mc-professor-chip-nome {
+  font-size: 13px;
+}
+
+/* --- VÍDEOS SEM RESULTADOS NA FILEIRA --- */
+.mc-fileira-vazia {
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+}

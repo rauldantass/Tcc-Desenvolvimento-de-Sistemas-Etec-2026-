@@ -1,0 +1,314 @@
+/* Container geral da página */
+.home-container {
+    background-color: var(--cor-fundo);
+    min-height: 100vh;
+    padding: 30px 40px;
+    margin-top: -3rem;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Ações do topo (Botão Novo Vídeo) */
+.home-top-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    min-height: 35px; /* Mantém espaço mesmo se não tiver botão */
+}
+
+.btn-geral {
+    background-color: #ffffff;
+    color: #121212;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-right: .5rem;
+}
+
+.btn-novo-video:hover {
+    background-color: #e0e0e0;
+}
+
+/* Banner Azul de Boas-vindas */
+.welcome-banner {
+    background: linear-gradient(135deg, #101010 0%, #4e4e4f 100%);
+    border-radius: 12px;
+    padding: 40px;
+    margin-bottom: 40px;
+    border: 1px solid #2a2f36;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content {
+    max-width: 600px;
+}
+
+.welcome-banner h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.welcome-banner p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.banner-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: #ffffff;
+    color: #1a365d;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Sessões de Vídeo (Grade) */
+.video-section {
+    margin-bottom: 40px;
+}
+
+.video-section h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* Cards de Vídeo */
+.video-card {
+    cursor: pointer;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.video-card:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.1);
+}
+
+.thumb-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--cor-fundo-cards);
+    margin-bottom: 10px;
+}
+
+.thumb-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* A barrinha vermelha na imagem (igual ao print "Continue Assistindo") */
+.progress-bar-red {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 4px;
+    background-color: #e50914;
+    width: 60%; /* Simula o progresso assistido */
+}
+
+.video-info h3 {
+    font-size: 14px;
+    color: #ffffff;
+    margin-bottom: 4px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.video-info p {
+    font-size: 12px;
+    color: #888888;
+}
+
+.btn-excluir {
+    background-color: #d9534f; /* Vermelho suave para atenção */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.btn-excluir:hover {
+    background-color: #c9302c;
+}
+
+.btn-escola {
+    background-color: #2563eb; /* Azul da marca */
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: background-color 0.2s;
+}
+
+.btn-escolaGroup {
+    display: flex;         /* Ativa o modo Flexbox */
+  flex-direction: row;   /* Alinha os itens em linha (já é o padrão, mas deixa explícito) */
+  gap: 12px;            /* Cria um espaçamento perfeito entre os dois botões */
+  
+  /* Opcional: Alinhamento horizontal */
+  justify-content: flex-start; /* Alinha os botões à esquerda (padrão) */
+  /* justify-content: center;    <- Descomente se quiser os botões centralizados */
+  /* justify-content: flex-end;  <- Descomente se quiser os botões jogados para a direita */
+  
+  /* Opcional: Alinhamento vertical (se a div for mais alta que os botões) */
+  align-items: center;
+}
+/* ==========================================
+   ESTADO DE CARREGAMENTO
+   ========================================== */
+.home-loading-texto {
+  color: white;
+  text-align: center;
+}
+
+/* ==========================================
+   MODO BUSCA (LISTA CENTRALIZADA)
+   ========================================== */
+.busca-resultado-texto {
+  color: #aaa;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.busca-resultado-termo {
+  color: white;
+}
+
+.busca-lista-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.busca-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.busca-item {
+  display: flex;
+  gap: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 12px;
+  transition: background 0.2s;
+}
+
+.busca-item:hover {
+  background: var(--cor-fundo-elevado);
+}
+
+.busca-item-thumb {
+  flex-shrink: 0;
+  width: 280px;
+  height: 158px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--cor-fundo-input);
+}
+
+.busca-item-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.busca-item-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.busca-item-titulo {
+  color: white;
+  font-size: 18px;
+  margin: 0;
+}
+
+.busca-item-autor {
+  color: #aaa;
+  font-size: 14px;
+  margin: 0;
+}
+
+.busca-item-curso {
+  color: #666;
+  font-size: 12px;
+  margin: 0;
+}
+
+.busca-item-btn-excluir {
+  width: fit-content;
+  margin-top: 8px;
+}
+
+.busca-vazio {
+  color: #aaa;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ==========================================
+   VARIAÇÃO DO BOTÃO EXCLUIR QUANDO É A ESCOLA REMOVENDO
+   ========================================== */
+.btn-excluir.variante-escola {
+  background-color: #dc2626;
+}
+
+.video-grid-vazio {
+  color: #aaa;
+}

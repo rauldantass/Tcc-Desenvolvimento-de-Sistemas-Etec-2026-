@@ -1,0 +1,53 @@
+/* ==========================================
+   VARIÁVEIS DE TEMA (CLARO / ESCURO)
+   ==========================================
+   Definidas no :root (tema escuro = padrão da plataforma) e sobrescritas
+   quando <html data-theme="claro"> (ver ThemeContext.jsx). Qualquer CSS
+   da aplicação que usar var(--cor-...) muda de cor automaticamente quando
+   o usuário troca o tema em Configurações. */
+
+:root {
+  --cor-fundo: #0f0f0f;
+  --cor-fundo-header: #0f0f0f;
+  --cor-fundo-cards: #1a1d27;
+  --cor-fundo-elevado: #1e2a3a;
+  --cor-fundo-input: #121212;
+  --cor-borda: #262626;
+
+  --cor-texto-principal: #ffffff;
+  --cor-texto-secundario: #aaaaaa;
+
+  --cor-accent: #3b82f6;
+  --cor-accent-hover: #2563eb;
+  --cor-perigo: #dc2626;
+  --cor-perigo-hover: #c9302c;
+
+  --sombra-card: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* ==========================================
+   TEMA CLARO
+   ========================================== */
+[data-theme="claro"] {
+  --cor-fundo: #f2f2f5;
+  --cor-fundo-header: #ffffff;
+  --cor-fundo-cards: #ffffff;
+  --cor-fundo-elevado: #eef1f6;
+  --cor-fundo-input: #ececf0;
+  --cor-borda: #e0e0e6;
+
+  --cor-texto-principal: #16171a;
+  --cor-texto-secundario: #5b5d66;
+
+  --cor-accent: #3b82f6;
+  --cor-accent-hover: #2563eb;
+  --cor-perigo: #dc2626;
+  --cor-perigo-hover: #c9302c;
+
+  --sombra-card: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Transição suave ao trocar de tema */
+body, .app, header, main {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}

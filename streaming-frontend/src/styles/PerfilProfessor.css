@@ -1,0 +1,194 @@
+/* ==========================================
+   PÁGINA: PERFIL DO PROFESSOR
+   ========================================== */
+
+/* --- ESTADOS DE CARREGAMENTO / ERRO --- */
+.pp-estado {
+  color: white;
+  padding: 32px;
+}
+
+/* --- CONTAINER GERAL --- */
+.pp-container {
+  padding: 32px;
+  color: white;
+  background: #0f0f0f;
+  min-height: 100vh;
+}
+
+/* --- BANNER DO PERFIL (FOTO + NOME + BOTÃO) --- */
+.pp-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  padding: 24px;
+  background: linear-gradient(135deg, #101010 0%, #4e4e4f 100%);
+  border-radius: 12px;
+  border: 1px solid #2a2f36;
+}
+
+.pp-banner-info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.pp-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #0d1b2a;
+  border: 3px solid #3b82f6;
+  flex-shrink: 0;
+}
+
+.pp-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pp-avatar-placeholder {
+  font-size: 40px;
+  line-height: 90px;
+  display: block;
+  text-align: center;
+}
+
+.pp-nome {
+  margin: 0;
+}
+
+.pp-contagem-videos {
+  color: #aaa;
+  margin: 4px 0 0;
+}
+
+/* --- BOTÃO "+ NOVO VÍDEO" (SÓ PARA QUEM PODE GERENCIAR) --- */
+.pp-btn-novo-video {
+  background: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* --- LISTAGEM DE VÍDEOS DO PROFESSOR --- */
+.pp-videos-titulo {
+  margin-bottom: 16px;
+}
+
+.pp-videos-vazio {
+  color: #aaa;
+}
+
+.pp-videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.pp-video-card {
+  background: var(--cor-fundo-cards);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+  position: relative;
+}
+
+.pp-video-card:hover {
+  transform: scale(1.02);
+}
+
+.pp-video-thumb {
+  width: 100%;
+  height: 150px;
+  background: var(--cor-fundo-input);
+}
+
+.pp-video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pp-video-info {
+  padding: 12px;
+}
+
+.pp-video-info.com-acao {
+  padding-right: 40px;
+}
+
+.pp-video-info-titulo {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.pp-video-info-curso {
+  color: #aaa;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* --- BOTÃO DE EXCLUIR VÍDEO (CANTO DO CARD) --- */
+.pp-btn-excluir-video {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* ==========================================
+   BANNER DE FUNDO DO PERFIL
+   ========================================== */
+.pp-banner-fundo {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: -40px; /* o banner "por baixo" do banner de informações, efeito sobreposto */
+  background: linear-gradient(135deg, #101010 0%, #4e4e4f 100%);
+}
+
+.pp-banner-fundo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pp-banner-btn-trocar {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 16px;
+  border-radius: 18px;
+  cursor: pointer;
+  font-size: 13px;
+  backdrop-filter: blur(4px);
+}
+
+.pp-banner-btn-trocar:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.pp-banner-info-sobreposto {
+  position: relative;
+  margin-top: 60px;
+}

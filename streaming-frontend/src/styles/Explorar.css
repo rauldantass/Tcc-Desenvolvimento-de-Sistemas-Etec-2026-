@@ -1,0 +1,106 @@
+/* ==========================================
+   PÁGINA: EXPLORAR
+   ========================================== */
+/* Reaproveita .video-grid / .video-card / .thumbnail-container (App.css)
+   para manter os cards de vídeo idênticos aos das outras telas. */
+
+.exp-container {
+  padding: 24px;
+  color: var(--cor-texto-principal);
+  background: var(--cor-fundo);
+  min-height: 100vh;
+}
+
+/* --- CABEÇALHO --- */
+.exp-header {
+  margin-bottom: 8px;
+}
+
+.exp-header-titulo {
+  margin: 0 0 4px;
+}
+
+.exp-header-subtitulo {
+  color: var(--cor-texto-secundario);
+  margin: 0 0 28px;
+}
+
+/* --- CHIPS DE CATEGORIA (FILTRO RÁPIDO) --- */
+.exp-categorias-lista {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.exp-categoria-chip {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-fundo-cards);
+  color: var(--cor-texto-principal);
+  cursor: pointer;
+  font-size: 13px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.exp-categoria-chip:hover {
+  border-color: var(--cor-accent);
+}
+
+.exp-categoria-chip.ativo {
+  background: var(--cor-accent);
+  border-color: var(--cor-accent);
+  color: white;
+  font-weight: bold;
+}
+
+/* --- FILEIRAS DE SEÇÃO (EM ALTA / LANÇAMENTOS / CATEGORIAS) --- */
+.exp-fileira {
+  margin-bottom: 40px;
+}
+
+.exp-fileira-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.exp-fileira-icone {
+  font-size: 20px;
+}
+
+.exp-fileira-titulo {
+  font-size: 20px;
+  margin: 0;
+}
+
+.exp-fileira-contagem {
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+}
+
+/* --- ESTADO VAZIO --- */
+.exp-vazio {
+  color: var(--cor-texto-secundario);
+  text-align: center;
+  padding: 60px 0;
+}
+
+/* --- SELO "EM ALTA" NO CANTO DA THUMB --- */
+.exp-selo-alta {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: var(--cor-perigo);
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.exp-thumb-wrapper {
+  position: relative;
+}

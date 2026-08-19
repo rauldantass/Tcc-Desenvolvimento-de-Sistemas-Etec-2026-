@@ -1,0 +1,200 @@
+/* ==========================================
+   PÁGINA: CONFIGURAÇÕES DO USUÁRIO
+   ========================================== */
+
+/* --- CONTAINER GERAL --- */
+.cfg-container {
+  padding: 32px;
+  color: var(--cor-texto-principal);
+  background: var(--cor-fundo);
+  min-height: 100vh;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* --- CABEÇALHO (VOLTAR + TÍTULO) --- */
+.cfg-header-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.cfg-header-titulo {
+  margin: 0;
+  margin-left: 3rem;
+}
+
+.cfg-btn-voltar {
+  padding: 6px 12px;
+}
+
+/* --- ABAS (PERFIL / SENHA / APARÊNCIA) --- */
+.cfg-abas {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.cfg-btn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #e10e0e00;
+  color: var(--cor-texto-principal);
+  font-size: 14px;
+}
+
+.cfg-btn-ativo {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: var(--cor-accent);
+  color: white;
+  font-size: 14px;
+}
+
+/* --- PREVIEW DA FOTO DE PERFIL (ABA PERFIL) --- */
+.cfg-foto-preview-wrapper {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.cfg-foto-preview {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 12px;
+  border: 2px solid var(--cor-accent);
+}
+
+.cfg-foto-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cfg-foto-preview-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+.cfg-foto-preview-nome {
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+
+.cfg-btn-trocar-foto {
+  background: transparent;
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-texto-principal);
+  padding: 8px 18px;
+  border-radius: 18px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.cfg-btn-trocar-foto:hover {
+  background: var(--cor-fundo-elevado);
+}
+
+/* --- CAMPOS DE FORMULÁRIO --- */
+.cfg-label {
+  display: block;
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.cfg-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-fundo-input);
+  color: var(--cor-texto-principal);
+  font-size: 14px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+.cfg-btn-salvar {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: var(--cor-accent);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.cfg-btn-salvar:hover {
+  background: var(--cor-accent-hover);
+}
+
+.cfg-btn-salvar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* --- ABA APARÊNCIA (TEMA CLARO/ESCURO) --- */
+.cfg-tema-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: #0000;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.cfg-tema-titulo {
+  margin: 0;
+  font-weight: bold;
+}
+
+.cfg-tema-descricao {
+  margin: 0;
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+}
+
+.cfg-tema-opcoes {
+  display: flex;
+  gap: 12px;
+}
+
+.cfg-tema-card {
+  flex: 1;
+  border: 2px solid var(--cor-borda);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  background: var(--cor-fundo-elevado);
+}
+
+.cfg-tema-card.selecionado {
+  border-color: var(--cor-accent);
+}
+
+.cfg-tema-card-icone {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.cfg-tema-card-nome {
+  font-size: 14px;
+  font-weight: bold;
+}

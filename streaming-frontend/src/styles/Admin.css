@@ -1,0 +1,126 @@
+/* ==========================================
+   PÁGINA: PAINEL DO ADMINISTRADOR
+   ========================================== */
+
+/* --- CONTAINER GERAL --- */
+.adm-container {
+  padding: 24px;
+  color: white;
+  background: #0f0f0f;
+  min-height: 100vh;
+}
+
+/* --- CABEÇALHO (TÍTULO + BOTÃO SAIR) --- */
+.adm-header-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+/* --- ABAS (ESCOLAS / CURSOS / USUÁRIOS / VÍDEOS) --- */
+.adm-abas {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+/* --- BOTÕES --- */
+.adm-btn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #595959;
+  color: white;
+}
+
+.adm-btn-ativo {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: black;
+  font-weight: bold;
+}
+
+.adm-btn-del {
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #dc2626;
+  color: white;
+}
+
+/* --- FORMULÁRIOS DE CADASTRO --- */
+.adm-form-cadastro {
+  margin-bottom: 24px;
+}
+
+.adm-input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #4e4e4e;
+  background: #020203;
+  color: white;
+  margin-right: 8px;
+}
+
+.adm-input-busca {
+  flex: 1;
+  min-width: 200px;
+}
+
+.adm-select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #4e4e4e;
+  background: #020203;
+  color: white;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.adm-select option {
+  text-transform: capitalize;
+}
+
+/* --- ÁREA DE FILTROS (ABAS USUÁRIOS / VÍDEOS) --- */
+.adm-area-filtros {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  background: #0f0f0f;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* --- TABELAS --- */
+.adm-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.adm-th {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #262626;
+  color: #aaa;
+}
+
+.adm-td {
+  padding: 10px;
+  border-bottom: 1px solid #262626;
+}
+
+.adm-td-capitalize {
+  text-transform: capitalize;
+}
+
+.adm-td-vazio {
+  text-align: center;
+  color: #aaa;
+}

@@ -1,0 +1,68 @@
+/* App.css - MODO NOTURNO YOUTUBE */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto-principal);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.main-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  background-color: var(--cor-fundo);
+}
+
+.content::-webkit-scrollbar { width: 8px; }
+.content::-webkit-scrollbar-thumb { background-color: #717171; border-radius: 10px; }
+.content::-webkit-scrollbar-track { background: transparent; }
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  row-gap: 40px;
+}
+
+.video-card {
+  cursor: pointer;
+}
+
+.thumbnail-container {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-color: var(--cor-fundo-cards);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.video-info h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: var(--cor-texto-principal);
+  line-height: 1.4;
+}
+
+.video-info p, .video-info small, .video-info .author {
+  font-size: 14px;
+  color: var(--cor-texto-secundario);
+}
